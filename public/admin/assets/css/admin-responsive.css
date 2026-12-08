@@ -1,0 +1,143 @@
+/* ==========================================================
+   admin-responsive.css
+   Save as: public/admin/assets/css/admin-responsive.css
+   Loaded AFTER the Corona template's style.css (see css.blade.php).
+   ========================================================== */
+
+/* ---------- Global safety rules ---------- */
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+.main-panel,
+.content-wrapper {
+  min-width: 0;            /* lets wide tables scroll instead of widening the page */
+}
+
+/* ---------- Reusable table helper ----------
+   Add class="admin_table" to a table and a data-label="..." to each <td>.
+   Desktop: normal table. Phones: each row becomes a card. */
+.admin_table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin_table th,
+.admin_table td {
+  vertical-align: middle;
+}
+
+.admin_table img {
+  max-width: 100px;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Wide tables that are NOT converted to cards still scroll sideways */
+.admin_table_scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ---------- Forms ---------- */
+.admin_form input[type="text"],
+.admin_form input[type="email"],
+.admin_form input[type="number"],
+.admin_form input[type="tel"],
+.admin_form input[type="file"],
+.admin_form select,
+.admin_form textarea {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* ---------- Tablets (991px and below) ---------- */
+@media (max-width: 991px) {
+  .content-wrapper {
+    padding: 1.25rem 1rem;
+  }
+
+  .admin_table th,
+  .admin_table td {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .admin_table img {
+    max-width: 70px;
+  }
+}
+
+/* ---------- Phones (575px and below) ---------- */
+@media (max-width: 575px) {
+  .content-wrapper {
+    padding: 1rem 0.75rem;
+  }
+
+  /* Table rows become cards */
+  .admin_table,
+  .admin_table tbody,
+  .admin_table tr,
+  .admin_table td {
+    display: block;
+    width: 100%;
+  }
+
+  .admin_table thead {
+    display: none;
+  }
+
+  .admin_table tr {
+    margin-bottom: 16px;
+    border: 1px solid #2c2e33;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .admin_table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    text-align: right;
+    border: none;
+    border-bottom: 1px solid #2c2e33;
+    padding: 10px 12px;
+  }
+
+  .admin_table td:last-child {
+    border-bottom: none;
+  }
+
+  .admin_table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    text-align: left;
+    flex-shrink: 0;
+  }
+
+  .admin_table img {
+    max-width: 80px;
+  }
+
+  /* Action buttons: easy to tap, wrap neatly */
+  .admin_table td .btn,
+  .admin_actions .btn {
+    min-height: 40px;
+    margin: 2px 0;
+  }
+
+  /* Forms: 16px text stops iPhones zooming in on tap */
+  .admin_form input,
+  .admin_form select,
+  .admin_form textarea {
+    font-size: 16px;
+  }
+
+  .admin_form .btn {
+    width: 100%;
+    min-height: 44px;
+  }
+}

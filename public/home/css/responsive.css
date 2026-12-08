@@ -1,0 +1,283 @@
+/* ==========================================================
+   responsive.css
+   Load AFTER bootstrap.css and style.css.
+   Requires in <head>:
+   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+   ========================================================== */
+
+/* ---------- Global safety rules (all screen sizes) ---------- */
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+table {
+  max-width: 100%;
+}
+
+/* ---------- Large desktops ---------- */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1170px;
+  }
+}
+
+@media (max-width: 1300px) {
+  .hero_area .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/* ---------- Small desktops / large tablets landscape ---------- */
+@media (max-width: 1120px) {
+  .slider_section .detail-box h1 {
+    font-size: 3.2rem;
+  }
+
+  .custom_nav-container .navbar-nav .nav-item .nav-link {
+    padding: 5px 12px;
+  }
+
+  .product_section .box {
+    margin-bottom: 20px;
+  }
+
+    .iteam_section .box {
+    margin-bottom: 20px;
+  }
+
+  
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width: 992px) {
+  .hero_area {
+    min-height: auto;
+  }
+
+  .custom_nav-container .navbar-nav {
+    padding-top: 15px;
+    align-items: center;
+  }
+
+  .custom_nav-container .navbar-nav .nav-item .nav-link {
+    padding: 5px 25px;
+    margin: 5px 0;
+  }
+
+  .slider_section .carousel-indicators {
+    margin-top: 45px;
+  }
+
+  .client_section .carousel-control-prev {
+    left: 15%;
+  }
+
+  .client_section .carousel-control-next {
+    right: 15%;
+  }
+
+  /* Product cards: 2-3 per row on tablets */
+  .product_section .row > [class*="col-"] {
+    margin-bottom: 20px;
+  }
+
+    /* iteam cards: 2-3 per row on tablets */
+  .iteam_section .row > [class*="col-"] {
+    margin-bottom: 20px;
+  }
+
+  /* Detail page: stack image and info if not already stacked */
+  .product_details .row > [class*="col-"] {
+    margin-bottom: 25px;
+  }
+
+  
+  /* Detail page: stack image and info if not already stacked */
+  .iteam_details .row > [class*="col-"] {
+    margin-bottom: 25px;
+  }
+
+  /* Footer columns */
+  .info_section .row > [class*="col-"],
+  .footer_section .row > [class*="col-"] {
+    margin-bottom: 25px;
+  }
+
+  /* Cart / order tables scroll sideways instead of breaking layout */
+  .table-wrapper,
+  .cart_section,
+  .order_section {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* ---------- Large phones / small tablets portrait ---------- */
+@media (max-width: 767px) {
+  .slider_bg_box img {
+    -o-object-position: top center;
+    object-position: top center;
+  }
+
+  .arrival_section .arrival_bg_box img {
+    -o-object-position: top right;
+    object-position: top right;
+  }
+
+  .client_section .carousel-control-prev {
+    left: 5%;
+  }
+
+  .client_section .carousel-control-next {
+    right: 5%;
+  }
+
+  .slider_section .detail-box,
+  .about_section .detail-box {
+    margin-bottom: 45px;
+  }
+
+  .about_section .row {
+    flex-direction: column-reverse;
+  }
+
+  .subscribe_section .box,
+  .arrival_section .box {
+    padding: 75px 25px;
+  }
+
+  .subscribe_section .subscribe_form form button {
+    margin-top: 15px;
+  }
+
+  /* Centre text blocks for readability */
+  .slider_section .detail-box,
+  .contact_section .heading_container,
+  .info_section .info_form {
+    text-align: center;
+  }
+
+  /* Forms: full-width inputs */
+  .contact_section input,
+  .contact_section textarea,
+  .subscribe_section input,
+  form input[type="text"],
+  form input[type="email"],
+  form input[type="tel"],
+  form input[type="number"],
+  form select,
+  form textarea {
+    width: 100%;
+  }
+
+  /* Buttons: easy to tap */
+  .btn,
+  button,
+  a.option1,
+  a.option2 {
+    min-height: 44px;
+  }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 576px) {
+  .heading_container h2 {
+    font-size: 2.2rem;
+  }
+
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  /* Product cards: two per row if columns are col-6 in the blade file */
+  .product_section .box .img-box {
+    height: 160px;
+  }
+
+    /* iteam cards: two per row if columns are col-6 in the blade file */
+  .iteam_section .box .img-box {
+    height: 160px;
+  }
+
+  .product_section .box .detail-box h6,
+  .product_section .box .detail-box h5 {
+    font-size: 14px;
+  }
+
+  
+  .iteam_section .box .detail-box h6,
+  .iteam_section .box .detail-box h5 {
+    font-size: 14px;
+  }
+
+  /* Cart table text smaller */
+  table th,
+  table td {
+    font-size: 13px;
+    padding: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading_container h2 {
+    font-size: 2rem;
+  }
+
+  .carousel_btn_box {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+  }
+
+  .client_section .carousel-control-prev,
+  .client_section .carousel-control-next {
+    position: unset;
+    transform: none;
+  }
+
+  .slider_section .detail-box p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar-brand span {
+    font-size: 20px;
+  }
+
+  .product_section .box .img-box {
+    height: 140px;
+  }
+
+  
+  .iteam_section .box .img-box {
+    height: 140px;
+  }
+
+}
+
+/* ---------- Small phones ---------- */
+@media (max-width: 376px) {
+  .slider_section .detail-box h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .slider_section .detail-box h1 {
+    font-size: 2.4rem;
+  }
+
+  .heading_container h2 {
+    font-size: 1.8rem;
+  }
+}

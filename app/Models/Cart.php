@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Cart extends Model
+{
+         protected $fillable = [
+        'name',
+        'email',
+        'phone',
+        'address',
+        'product_title',
+        'quantity',
+        'price',
+        'image',
+        'product_id',
+        'user_id',
+
+    ];
+}
