@@ -269,18 +269,18 @@
                         Please transfer the total amount to the following bank account.
                         <br>
                         <strong>Important:</strong> Please mention your Order ID in the payment reference 
-                        and send your tranfer receipt to this WhatsApp line: 08037418543.
+                        and send your tranfer receipt to this WhatsApp line:.
                         
                     </p>
 
                     <p style="text-align: center;">Here are the account details to pay to:</p>
 
                     <h2 class="account_details">
-                        Account Name: Emilia C. Ani
+                        Account Name: 
                         <br>
-                        Account Number: 8037418543
+                        Account Number: 
                         <br>
-                        Bank Name: Palmpay
+                        Bank Name: 
                     </h2>
 
                     <div class="transfer_actions">
@@ -302,7 +302,7 @@
       @include('home.footer')
       <!-- footer end -->
       <div class="cpy_">
-         <p class="mx-auto"> Copyright © vitawithmilia 2026 Build By <a href="https://ugwokecelestine.github.io/portfolio.github.io/">Engr.Ugwoke Onyedikachi.C.</a><br>
+         <p class="mx-auto"> Copyright © Ecommerce 2026 Build By <a href="https://ugwokecelestine.github.io/portfolio.github.io/">Engr.Ugwoke Onyedikachi.C.</a><br>
 
            <a href="https://" target="_blank"></a>
 
