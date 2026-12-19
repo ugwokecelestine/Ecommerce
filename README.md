@@ -1,4 +1,137 @@
-<<<<<<< HEAD
+# Ecommerce
+
+An e-commerce web application built with the Laravel framework. Customers can browse products, manage their accounts, and pay online, while administrators manage the store from a dashboard.
+
+## Features
+
+- User registration, login, and account management (Laravel Jetstream)
+- Product catalogue with categories
+- Shopping cart and checkout
+- Online payments with Paystack
+- Customer accounts with saved addresses
+- Admin dashboard with role-based access
+- Responsive design that works on phones and desktops
+
+
+## Tech Stack
+
+- **Backend:** PHP 8.2, Laravel
+- **Frontend:** Blade, Livewire, HTML5, CSS3, JavaScript, Bootstrap
+- **Database:** MySQL
+- **Authentication:** Laravel Jetstream
+- **Payments:** Paystack API
+- **Local environment:** XAMPP
+
+## Screenshots
+
+
+```
+
+```
+
+## Getting Started
+
+### Requirements
+
+- PHP 8.2 or higher
+- Composer
+- Node.js and npm
+- MySQL (XAMPP works well on Windows)
+
+### Installation
+
+1. Clone the repository
+
+   ```
+   git clone https://github.com/ugwokecelestine/Ecommerce.git
+   cd Ecommerce
+   ```
+
+2. Install PHP dependencies
+
+   ```
+   composer install
+   ```
+
+3. Install frontend dependencies and build assets
+
+   ```
+   npm install
+   npm run build
+   ```
+
+4. Create your environment file and generate the app key
+
+   ```
+   copy .env.example .env
+   php artisan key:generate
+   ```
+
+   On macOS or Linux, use `cp .env.example .env` instead of `copy`.
+
+5. Create a MySQL database, then update these values in `.env`
+
+   ```
+   DB_DATABASE=your_database_name
+   DB_USERNAME=root
+   DB_PASSWORD=
+   ```
+
+6. Add your Paystack keys to `.env`
+
+   ```
+   PAYSTACK_PUBLIC_KEY=your_public_key
+   PAYSTACK_SECRET_KEY=your_secret_key
+   ```
+
+7. Run the migrations 
+
+   ```
+   php artisan migrate 
+   ```
+
+8. Start the development server
+
+   ```
+   php artisan serve
+   ```
+
+   Open http://localhost:8000 in your browser.
+
+## Usage
+
+- Register a new account to shop as a customer.
+- Log in with an admin account to reach the dashboard.
+
+```
+Email: admin@example.com
+Password: password
+```
+
+## Project Structure
+
+```
+app/         Application logic (models, controllers, Livewire components)
+database/    Migrations and seeders
+resources/   Blade views, CSS, and JavaScript
+routes/      Web routes
+public/      Public assets and entry point
+```
+
+## Author
+
+**Ugwoke Onyedikachi Celestine**
+Full-Stack Developer, Enugu, Nigeria
+
+- Email: ugwokeonyedikach25@gmail.com
+- LinkedIn: https://www.linkedin.com/in/ugwokeonyedikachi
+- Portfolio: https://ugwokecelestine.github.io/portfolio.github.io/
+
+## License
+
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
