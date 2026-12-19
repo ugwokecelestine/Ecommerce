@@ -81,7 +81,7 @@
       
       <!-- footer end -->
       <div class="cpy_">
-         <p class="mx-auto"> Copyright © vitawithmilia 2026 Build By <a href="https://ugwokecelestine.github.io/portfolio.github.io/">Engr.Ugwoke Onyedikachi.C.</a><br>
+         <p class="mx-auto"> Copyright © Ecommerce 2026 Build By <a href="https://ugwokecelestine.github.io/portfolio.github.io/">Engr.Ugwoke Onyedikachi.C.</a><br>
          
             <a href="https://" target="_blank"></a>
          
