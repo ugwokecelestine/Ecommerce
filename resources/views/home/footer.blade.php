@@ -65,9 +65,9 @@
                         <a href="{{route('redirect')}}"><img class="img-fluid" src="{{asset('images/logo.jpg')}}" alt="VitaWithMilia" /></a>
                       </div>
                       <div class="information_f">
-                        <p><strong>ADDRESS:</strong> 2 Omagha Street New Haven, Enugu </p>
-                        <p><strong>PHONE NUMBER:</strong> 08037418543</p>
-                        <p><strong>EMAIL:</strong> customercare@vitawithmilia.com</p>
+                        <p><strong>ADDRESS:</strong> Enugu </p>
+                        <p><strong>PHONE NUMBER:</strong> 1234567890</p>
+                        <p><strong>EMAIL:</strong> customercare@ecommerce.com</p>
                       </div>
                    </div>
                </div>
